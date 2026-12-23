@@ -32,7 +32,8 @@ gh repo create chorrell/<name> --template chorrell/template-repo --public --clon
 Then:
 
 1. Retitle this README and describe the new project.
-2. Rewrite `AGENTS.md` for the project. Keep `CLAUDE.md` as it is.
+2. Rewrite `AGENTS.md` for the project. Do not add a tree of the files, because
+   agents can list them and the tree goes out of date. Keep `CLAUDE.md` as it is.
 3. Add language-specific pre-commit hooks (ruff, shellcheck, hadolint,
    terraform, ...) and Dependabot ecosystems (`docker`, `uv`, `terraform`, ...).
 4. Add language-specific entries to `.gitignore`.

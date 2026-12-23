@@ -28,9 +28,10 @@ repositories.
   [horrell-consulting/github-settings](https://github.com/horrell-consulting/github-settings)
   for `horrell-consulting` repositories. Don't change them in the GitHub UI.
 - Run `prek run --all-files` before pushing (the markdownlint hook needs
-  Docker). CI runs markdownlint on pull requests to `main`, and zizmor on
-  every pull request and push to `main`. `zizmor / zizmor` is a required check
-  on every repository, so don't remove the zizmor stub.
+  Docker). CI runs markdownlint on pull requests to `main`, the pre-commit
+  hooks on every pull request, and zizmor on every pull request and push to
+  `main`. `zizmor / zizmor` is a required check on every repository, so don't
+  remove the zizmor stub.
 - Dependabot opens one monthly `chore(deps): bump the tooling group ...` PR
   for Actions and pre-commit hooks. `dependabot-automerge.yml` merges it once
   checks pass if every update is minor or patch; majors wait for review. Add

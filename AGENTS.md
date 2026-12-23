@@ -5,26 +5,6 @@ created from. It contains only shared configuration, no application code. See
 [README.md](README.md) for what each file does and the checklist for new
 repositories.
 
-## Structure
-
-```text
-├── .pre-commit-config.yaml     # gitleaks, markdownlint-cli2 (Docker), hygiene hooks, zizmor
-├── .markdownlint.yaml          # MD013 (line length) disabled
-├── .gitignore                  # Language-agnostic: OS files, .env*, editor dirs, .claude/settings.local.json
-├── .gitattributes              # * text=auto
-├── AGENTS.md / CLAUDE.md       # Agent guidance; CLAUDE.md only imports AGENTS.md
-├── LICENSE                     # MPL-2.0
-└── .github/
-    ├── CODEOWNERS              # * @chorrell
-    ├── dependabot.yml          # github-actions + pre-commit in one monthly `tooling` PR, 7-day cooldown
-    ├── zizmor.yml              # chorrell/* may be tag-pinned; everything else hash-pinned
-    └── workflows/
-        ├── markdownlint.yml    # PR stub calling chorrell/workflows markdownlint.yml@v1
-        ├── pre-commit.yml      # PR stub calling chorrell/workflows pre-commit.yml@v1
-        ├── dependabot-automerge.yml # PR stub: auto-merges minor/patch `tooling` PRs
-        └── zizmor.yml          # PR + main stub calling chorrell/workflows zizmor.yml@v1
-```
-
 ## Rules
 
 - **Everything here is copied into every new repository.** Keep it

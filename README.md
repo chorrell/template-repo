@@ -17,7 +17,6 @@ starts with the same baseline instead of copying files by hand.
 | [`.github/workflows/dependabot-automerge.yml`](.github/workflows/dependabot-automerge.yml) | Auto-merges the Dependabot `tooling` PR once checks pass, when every update is minor or patch |
 | [`.github/workflows/zizmor.yml`](.github/workflows/zizmor.yml) | Audits GitHub Actions workflows with zizmor on pull requests and pushes to `main`, using the shared chorrell/workflows workflow |
 | [`.github/zizmor.yml`](.github/zizmor.yml) | Lets `chorrell/*` reusable workflows be pinned by tag; everything else must be pinned by commit hash |
-| [`.github/CODEOWNERS`](.github/CODEOWNERS) | Requests my review on every change |
 | [`.markdownlint.yaml`](.markdownlint.yaml) | Markdown lint rules (line length is not enforced) |
 | [`.gitignore`](.gitignore) / [`.gitattributes`](.gitattributes) | Language-agnostic ignores and LF normalization |
 | [`AGENTS.md`](AGENTS.md) / [`CLAUDE.md`](CLAUDE.md) | Guidance for coding agents; `CLAUDE.md` imports `AGENTS.md` |
@@ -37,7 +36,7 @@ Then:
 3. Add language-specific pre-commit hooks (ruff, shellcheck, hadolint,
    terraform, ...) and Dependabot ecosystems (`docker`, `uv`, `terraform`, ...).
 4. Add language-specific entries to `.gitignore`.
-5. Check that `CODEOWNERS` and `LICENSE` still fit.
+5. Check that `LICENSE` still fits.
 6. Add the repository to the settings repo for its owner, with any CI checks
    it should require beyond `zizmor / zizmor`, which every repository
    requires. Each one's daily bot proposes new repositories:
